@@ -98,7 +98,7 @@ export default function OpenGraphImage() {
                 letterSpacing: "-0.05em",
               }}
             >
-              {t(siteData.role)}
+              {t(siteData.role, "en")}
             </div>
             <div
               style={{
@@ -109,12 +109,12 @@ export default function OpenGraphImage() {
                 maxWidth: 900,
               }}
             >
-              {t(siteData.headline)}
+              {t(siteData.headline, "en")}
             </div>
           </div>
 
           <div style={{ display: "flex", gap: 18, alignItems: "center" }}>
-            {["JavaScript", "TypeScript", "Node.js", "React"].map((item) => (
+            {["Python", "FastAPI", "React", "TypeScript"].map((item) => (
               <div
                 key={item}
                 style={{

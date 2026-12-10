@@ -4,15 +4,15 @@ import { siteData, t } from "@/data/site";
 import { useLocale } from "@/context/LocaleContext";
 import SectionWrapper from "@/components/ui/SectionWrapper";
 import SectionHeading from "@/components/ui/SectionHeading";
-import { Code2, Brain, Database, Users, Puzzle } from "lucide-react";
+import { Code2, Brain, Workflow, Users, Puzzle } from "lucide-react";
 
 const interestIcons: Record<string, React.ReactNode> = {
   "Desenvolvimento Full Stack": <Code2 size={16} />,
   "Full Stack Development": <Code2 size={16} />,
   "Inteligência Artificial": <Brain size={16} />,
   "Artificial Intelligence": <Brain size={16} />,
-  "Bancos de Dados": <Database size={16} />,
-  Databases: <Database size={16} />,
+  "Automação": <Workflow size={16} />,
+  Automation: <Workflow size={16} />,
   "Liderança de Equipes": <Users size={16} />,
   "Team Leadership": <Users size={16} />,
   "Resolução de Problemas": <Puzzle size={16} />,
