@@ -9,12 +9,12 @@ interface LocaleContextValue {
 }
 
 const LocaleContext = createContext<LocaleContextValue>({
-  locale: "pt",
+  locale: "en",
   setLocale: () => {},
 });
 
 export function LocaleProvider({ children }: { children: React.ReactNode }) {
-  const [locale, setLocale] = useState<Locale>("pt");
+  const [locale, setLocale] = useState<Locale>("en");
   return (
     <LocaleContext.Provider value={{ locale, setLocale }}>
       {children}

@@ -255,12 +255,12 @@ export default function Hero() {
           <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center lg:justify-start gap-3 w-full sm:w-auto">
             <motion.button
               {...reveal(0.52, 18)}
-              onClick={() => handleScroll("#projects")}
+              onClick={() => handleScroll("#journey")}
               className="group relative overflow-hidden min-h-11 px-6 py-3.5 bg-gradient-to-r from-primary to-accent hover:brightness-110 text-white rounded-xl font-medium text-sm transition-all duration-300 flex items-center justify-center gap-2 shadow-[0_0_20px_rgba(45,140,110,0.18)] hover:shadow-[0_0_30px_rgba(45,140,110,0.28)] active:scale-95 min-w-[12rem]"
             >
               <span className="absolute inset-0 bg-[linear-gradient(120deg,transparent,rgba(255,255,255,0.22),transparent)] translate-x-[-140%] group-hover:translate-x-[140%] transition-transform duration-700" />
               <span className="relative z-10 inline-flex items-center gap-2">
-                {locale === "pt" ? "Ver projetos" : "View projects"}
+                {locale === "pt" ? "Ver experiência" : "View experience"}
                 <ArrowRight
                   size={15}
                   className="transition-transform group-hover:translate-x-0.5"
@@ -301,8 +301,8 @@ export default function Hero() {
             <span className="inline-flex items-center gap-2">
               <span className="h-2 w-2 rounded-full bg-primary/80 shadow-[0_0_14px_rgba(45,140,110,0.55)]" />
               {locale === "pt"
-                ? "Foco de estudos: JavaScript, TypeScript, Node.js e React"
-                : "Study focus: JavaScript, TypeScript, Node.js and React"}
+                ? "Stack: Python, FastAPI, React e TypeScript"
+                : "Stack: Python, FastAPI, React and TypeScript"}
             </span>
           </motion.div>
         </div>

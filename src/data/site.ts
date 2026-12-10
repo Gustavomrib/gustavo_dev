@@ -11,23 +11,23 @@ export const siteData = {
   firstName: "Gustavo",
   fullName: "Gustavo Marques Lopes Ribeiro",
   role: {
-    pt: "Desenvolvimento Full Stack com Node.js em formação",
-    en: "Full Stack development with Node.js in training",
+    pt: "Estagiário de Desenvolvimento em IA · Python + React",
+    en: "AI Development Intern · Python + React",
   },
   headline: {
-    pt: "Estudante de Engenharia de Software, estagiário em IA e bolsista de iniciação científica na UFF. Construindo minha base em desenvolvimento web, com foco em oportunidades júnior remotas no Brasil.",
-    en: "Software Engineering student, AI intern and undergraduate research scholar at UFF. Building my foundation in web development, focused on remote junior opportunities in Brazil.",
+    pt: "Estudante de Engenharia de Software, estagiário no time de IA da Tecnored e bolsista de iniciação científica na UFF. Construo ferramentas internas de ponta a ponta, da API à tela e ao deploy.",
+    en: "Software Engineering student, intern on Tecnored's AI team and undergraduate research scholar at UFF. I build internal tools end to end, from the API to the screen to the deploy.",
   },
   description: {
-    pt: "Foco de estudos em JavaScript, TypeScript, Node.js e React. Experiência anterior de 2+ anos em logística com liderança de equipes.",
-    en: "Study focus on JavaScript, TypeScript, Node.js and React. 2+ years of prior experience in logistics with team leadership.",
+    pt: "No dia a dia: Python, FastAPI, React, TypeScript, Docker e GitHub Actions. Antes da tecnologia, 2+ anos em logística com liderança de equipes.",
+    en: "Day to day: Python, FastAPI, React, TypeScript, Docker and GitHub Actions. Before tech, 2+ years in logistics leading teams.",
   },
   cta: {
-    pt: "Aberto a vagas júnior remotas em desenvolvimento Full Stack com Node.js",
-    en: "Open to remote junior Full Stack (Node.js) roles",
+    pt: "Aberto a vagas júnior remotas em backend ou full stack, inclusive em times de fora",
+    en: "Open to remote junior backend or full-stack roles, including international teams",
   },
   avatarUrl: "/avatar.jpg",
-  resumeUrl: "/Gustavo_Marques_CV.pdf?v=2026-09",
+  resumeUrl: "/Gustavo_Marques_CV.pdf?v=2026-12",
   location: "Barra Mansa, Rio de Janeiro",
 
   // --- Links Sociais ---
@@ -43,28 +43,28 @@ export const siteData = {
     title: { pt: "Sobre Mim", en: "About Me" },
     paragraphs: {
       pt: [
-        "Sou estudante de Engenharia de Software, atualmente no 6º período, com foco de estudos em desenvolvimento full stack com Node.js. Estou construindo minha base em JavaScript, TypeScript, React e bancos de dados para desenvolver aplicações web completas.",
-        "Atualmente sou estagiário na Célula de Inteligência Artificial da Tecnored e participo de uma bolsa de iniciação científica na Universidade Federal Fluminense (UFF), no Aterrado, voltada ao desenvolvimento full stack. Na bolsa, estou na etapa inicial de estudos e preparação técnica.",
-        "Antes de ingressar em tecnologia, atuei por mais de dois anos em logística. Essa experiência contribuiu para desenvolver organização, comunicação, liderança de equipes e resolução de problemas. Meu objetivo é evoluir para uma oportunidade júnior remota no Brasil.",
+        "Sou estagiário no time de desenvolvimento de IA da Tecnored desde abril de 2026. Entreguei o CRM interno e hoje cuido da evolução e do versionamento dele, estou construindo sozinho o Portal de Tarefas do Jurídico (cerca de 70% pronto) e automatizei os relatórios mensais de indicadores, que viram apresentações padronizadas.",
+        "Trabalho com Python e FastAPI no backend, React e TypeScript no frontend, testes com pytest e Vitest, Docker Compose e GitHub Actions. Uso ferramentas de IA como o Claude Code todos os dias, e só publico código que consigo explicar, testar e melhorar.",
+        "Curso Engenharia de Software na UBM (formatura no fim de 2027) e, de outubro de 2026 a abril de 2027, sou bolsista de iniciação científica na UFF, no Aterrado, em um projeto de desenvolvimento full stack. Antes da tecnologia, passei mais de dois anos em logística liderando equipes. Meu objetivo é uma vaga júnior remota em backend ou full stack, inclusive em times de fora.",
       ],
       en: [
-        "I'm a Software Engineering student, currently in my 6th semester, with a study focus on full stack development with Node.js. I'm building my foundation in JavaScript, TypeScript, React and databases to develop complete web applications.",
-        "I'm currently an intern at Tecnored's Artificial Intelligence Cell and I take part in an undergraduate research scholarship at Universidade Federal Fluminense (UFF), in Aterrado, focused on full stack development. In the scholarship, I'm in the initial stage of study and technical preparation.",
-        "Before moving into tech, I worked for over two years in logistics. That experience helped me develop organization, communication, team leadership and problem-solving skills. My goal is to grow into a remote junior opportunity in Brazil.",
+        "I've been an intern on Tecnored's AI development team since April 2026. I delivered the internal CRM and now own its evolution and versioning, I'm building the legal team's task portal on my own (about 70% done), and I automated the monthly KPI reports into standardized slide decks.",
+        "I work with Python and FastAPI on the backend, React and TypeScript on the frontend, testing with pytest and Vitest, Docker Compose and GitHub Actions. I use AI tools like Claude Code every day, and I only ship code I can explain, test and improve.",
+        "I study Software Engineering at UBM (graduating in late 2027) and, from October 2026 to April 2027, I'm an undergraduate research scholar at UFF on a full-stack development project. Before tech, I spent over two years in logistics leading teams. I'm looking for a remote junior backend or full-stack role, including international teams.",
       ],
     },
     interests: {
       pt: [
         "Desenvolvimento Full Stack",
         "Inteligência Artificial",
-        "Bancos de Dados",
+        "Automação",
         "Liderança de Equipes",
         "Resolução de Problemas",
       ],
       en: [
         "Full Stack Development",
         "Artificial Intelligence",
-        "Databases",
+        "Automation",
         "Team Leadership",
         "Problem-Solving",
       ],
@@ -73,19 +73,19 @@ export const siteData = {
 
   // --- Skills / Estudos ---
   skills: {
-    title: { pt: "Foco de aprendizado", en: "Learning focus" },
+    title: { pt: "Stack do dia a dia", en: "Day-to-day stack" },
     description: {
-      pt: "Estou desenvolvendo minha base em programação e aplicações web por meio de estudos e projetos práticos.",
-      en: "I'm building my foundation in programming and web applications through study and hands-on projects.",
+      pt: "As tecnologias que uso no estágio, do backend ao deploy.",
+      en: "The tools I use at work, from the backend to the deploy.",
     },
     focus: {
-      pt: ["JavaScript", "TypeScript", "Node.js", "React", "Bancos de dados"],
-      en: ["JavaScript", "TypeScript", "Node.js", "React", "Databases"],
+      pt: ["Python", "FastAPI", "React", "TypeScript", "pytest", "Docker", "GitHub Actions", "Node.js", "Claude Code"],
+      en: ["Python", "FastAPI", "React", "TypeScript", "pytest", "Docker", "GitHub Actions", "Node.js", "Claude Code"],
     },
-    previousLabel: { pt: "Experiências anteriores", en: "Previous background" },
+    previousLabel: { pt: "Estudando e já usei", en: "Studying & past experience" },
     previous: {
-      pt: ["Java", "C#", ".NET", "Cibersegurança (fundamentos)"],
-      en: ["Java", "C#", ".NET", "Cybersecurity (fundamentals)"],
+      pt: ["Java + Spring Boot (estudando)", "C#", ".NET", "Cibersegurança (fundamentos)"],
+      en: ["Java + Spring Boot (studying)", "C#", ".NET", "Cybersecurity (fundamentals)"],
     },
     soft: [
       { pt: "Liderança", en: "Leadership" },
@@ -119,20 +119,20 @@ export const siteData = {
   // --- Experiência / Formação ---
   journey: [
     {
-      year: { pt: "Atual", en: "Current" },
+      year: { pt: "04/2026 — Atual", en: "04/2026 — Current" },
       title: {
-        pt: "Estagiário — Célula de Inteligência Artificial",
-        en: "Intern — Artificial Intelligence Cell",
+        pt: "Estagiário — Time de Desenvolvimento de IA",
+        en: "Intern — AI Development Team",
       },
       company: { pt: "Tecnored", en: "Tecnored" },
       description: {
-        pt: "Apoio a iniciativas internas de IA aplicada e automação de processos, com participação em estudos de ferramentas e organização de orientações para as equipes.",
-        en: "Supporting internal applied-AI and process-automation initiatives, taking part in tool research and organizing guidance materials for the teams.",
+        pt: "Entreguei o CRM interno e cuido da evolução e do versionamento (GitHub, Conventional Commits, semantic-release e 3 workflows de CI/CD). Construo sozinho o Portal de Tarefas do Jurídico (FastAPI, React, login Azure AD, pytest com cobertura mínima de 85%). Automatizei os relatórios mensais de indicadores a partir de 5 fontes de dados.",
+        en: "Delivered the internal CRM and own its evolution and versioning (GitHub, Conventional Commits, semantic-release and 3 CI/CD workflows). Building the legal team's task portal on my own (FastAPI, React, Azure AD login, pytest with 85% minimum coverage). Automated the monthly KPI reports from 5 data sources.",
       },
       type: "work" as const,
     },
     {
-      year: { pt: "09/2026 — Atual", en: "09/2026 — Current" },
+      year: { pt: "10/2026 — 04/2027", en: "10/2026 — 04/2027" },
       title: {
         pt: "Bolsista de Iniciação Científica",
         en: "Undergraduate Research Scholar",
@@ -143,7 +143,7 @@ export const siteData = {
       },
       description: {
         pt: "Participação em projeto voltado ao desenvolvimento full stack. Atualmente na fase inicial de estudos de conceitos e preparação técnica para as atividades do projeto.",
-        en: "Participation in a project focused on full stack development. Currently in the initial stage of studying concepts and technical preparation for the project's activities.",
+        en: "Research project focused on full-stack development. Currently in the study and technical preparation phase.",
       },
       type: "education" as const,
     },
@@ -155,8 +155,8 @@ export const siteData = {
       },
       company: { pt: "UBM — Universidade de Barra Mansa", en: "UBM — Barra Mansa University" },
       description: {
-        pt: "Graduação em andamento (6º período), com foco de estudos em desenvolvimento full stack: JavaScript, TypeScript, Node.js, React e bancos de dados.",
-        en: "Undergraduate degree in progress (6th semester), with a study focus on full stack development: JavaScript, TypeScript, Node.js, React and databases.",
+        pt: "Graduação em andamento (6º período), com formatura prevista para o fim de 2027.",
+        en: "Bachelor's degree in progress (6th semester), graduating in late 2027.",
       },
       type: "education" as const,
     },
@@ -204,9 +204,8 @@ export const siteData = {
   // --- Navegação ---
   navigation: [
     { label: { pt: "Sobre", en: "About" }, href: "#about" },
-    { label: { pt: "Projetos", en: "Projects" }, href: "#projects" },
     { label: { pt: "Experiência e formação", en: "Experience & education" }, href: "#journey" },
-    { label: { pt: "Estudos", en: "Studies" }, href: "#skills" },
+    { label: { pt: "Stack", en: "Stack" }, href: "#skills" },
     { label: { pt: "Contato", en: "Contact" }, href: "#contact" },
   ],
 };

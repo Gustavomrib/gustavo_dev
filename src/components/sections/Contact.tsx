@@ -190,8 +190,8 @@ export default function Contact() {
                 </h3>
                 <p className="text-sm text-muted leading-relaxed">
                   {locale === "pt"
-                    ? "Tenho interesse em oportunidades júnior de desenvolvimento full stack com Node.js, em trabalho remoto no Brasil. Me envie um e-mail ou WhatsApp que retorno o quanto antes."
-                    : "I'm interested in junior full stack development opportunities with Node.js, working remotely in Brazil. Send me an email or WhatsApp and I'll reply as soon as possible."}
+                    ? "Tenho interesse em vagas júnior remotas em backend ou full stack, inclusive em times de fora. Me envie um e-mail ou WhatsApp que retorno o quanto antes."
+                    : "I'm interested in remote junior backend or full-stack roles, including international teams. Send me an email or WhatsApp and I'll reply as soon as possible."}
                 </p>
               </div>
 
